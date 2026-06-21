@@ -1,4 +1,10 @@
 # Food Store - Sistema de Gestión de Pedidos
+### 👥 Integrantes del Grupo
+
+*   **Torrez, Fernando**
+*   **Sanchez, Ignacio**
+*   Grupo 5
+
 
 Este proyecto es el **Trabajo Práctico Integrador** desarrollado para la materia **Programación 2** de la Tecnicatura Universitaria en Programación de la Universidad Tecnológica Nacional (UTN). Consiste en una aplicación de consola para la administración integral de un comercio gastronómico, desarrollada en Java pura con persistencia relacional sobre MySQL.
 
